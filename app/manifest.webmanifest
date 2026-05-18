@@ -1,0 +1,27 @@
+{
+  "name": "Naruto AR Cam",
+  "short_name": "NarutoAR",
+  "description": "웹캠 손추적으로 라센간/치도리 이펙트를 실시간 합성하는 AR 카메라.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "minimal-ui",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "ko",
+  "categories": ["entertainment", "photo", "social"],
+  "icons": [
+    {
+      "src": "icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

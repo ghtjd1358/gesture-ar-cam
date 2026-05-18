@@ -1,0 +1,11 @@
+# Vercel 배포에 포함하지 않을 파일
+docs/
+.claude/
+memory/
+*.md
+node_modules/
+.git/
+.vscode/
+.idea/
+.env
+.env.*

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone *)",
+      "Bash(node -c app/main.js)",
+      "Bash(node -c app/install.js)",
+      "Bash(node -c app/sw.js)",
+      "mcp__plugin_vercel_vercel__deploy_to_vercel",
+      "Bash(command -v vercel)",
+      "Bash(command -v npx)",
+      "Bash(mkdir -p public/assets)",
+      "Bash(cp docs/source-repo/assets/naruto.mp4 public/assets/)",
+      "Bash(cp docs/source-repo/assets/sasuke.mp4 public/assets/)",
+      "Bash(node *)"
+    ]
+  }
+}

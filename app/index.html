@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="NarutoAR">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.svg">
+  <title>Naruto AR Cam</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <video id="cam" autoplay playsinline muted></video>
+    <canvas id="stage"></canvas>
+
+    <div id="hud">
+      <button id="installBtn" class="btn-pill" hidden>📲 홈 화면에 설치</button>
+      <div id="hud-right">
+        <button id="toggleSkeleton" class="btn-icon" aria-label="손 가이드 토글" title="손 가이드 토글">✋</button>
+        <button id="toggleCam" class="btn-icon" aria-label="카메라 전환" title="카메라 전환">⇄</button>
+      </div>
+    </div>
+
+    <div id="loading" class="overlay">
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="loadingText">카메라 + 손추적 준비 중...</p>
+    </div>
+
+    <div id="error" class="overlay" hidden>
+      <h2>실행 불가</h2>
+      <p id="errorText"></p>
+      <button id="retryBtn" class="btn-pill">다시 시도</button>
+    </div>
+
+    <div id="iosInstall" class="modal" hidden>
+      <div class="modal-content">
+        <h2>홈 화면에 설치</h2>
+        <p class="muted">Safari에서 다음 순서로 추가하면 일반 앱처럼 풀스크린으로 떠.</p>
+        <ol>
+          <li>화면 하단의 <span class="kbd">공유 ⬆︎</span> 버튼 탭</li>
+          <li>스크롤해서 <span class="kbd">홈 화면에 추가</span> 선택</li>
+          <li>오른쪽 상단 <span class="kbd">추가</span> 탭</li>
+        </ol>
+        <button id="iosInstallClose" class="btn-pill">알겠어</button>
+      </div>
+    </div>
+
+    <div id="debug" hidden></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4/hands.js" crossorigin="anonymous"></script>
+  <script src="main.js" defer></script>
+  <script src="install.js" defer></script>
+</body>
+</html>
